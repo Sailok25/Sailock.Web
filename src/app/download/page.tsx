@@ -14,7 +14,7 @@ import InstallSteps from "@/components/download/InstallSteps";
 import SystemRequirements from "@/components/download/SystemRequirements";
 import useLocale from "@/hooks/useLocale";
 
-const OWNER = "Sailock-Lab";
+const OWNER = "Sailok25";
 const REPO = "Sailock.Windows";
 
 type OS = "windows" | "android" | "mac" | "linux";

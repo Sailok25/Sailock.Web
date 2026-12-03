@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import useLocale from "@/hooks/useLocale";
 
-const OWNER = "Sailock-Lab";
+const OWNER = "Sailok25";
 const REPO = "Sailock.Windows";
 
 interface RepoStats {
