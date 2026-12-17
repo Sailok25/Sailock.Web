@@ -1,54 +1,58 @@
 {
     "download": {
         "title": "Sailockをダウンロード",
-        "latestVersion": "最新バージョン:",
-        "loadingVersion": "最新バージョンを読み込んでいます...",
-        "os": {
-            "windows": "Windows",
-            "android": "Android",
-            "mac": "macOS",
-            "linux": "Linux",
-            "comingSoon": "近日公開"
+        "version": "バージョン",
+        "hero": {
+            "badge": "Android で利用可能",
+            "title": "スマートフォンで Sailock",
+            "description": "インターネットもアカウントもクラウドも不要のパスワードマネージャー。すべて暗号化してスマートフォンに保存します。"
         },
-        "action": {
-            "downloadFor": "ダウンロード:",
-            "loading": "読み込み中...",
-            "viewReleases": "GitHubでリリースを見る",
-            "notAvailable": "まだビルドがありません:",
-            "androidSoon": "Android 版 Sailock はまもなく登場します。"
-        },
-        "installSteps": {
-            "title": "インストール方法",
-            "subtitle": "3つのステップでパスワードを保護できます。",
-            "step1": {
-                "number": "ステップ1",
-                "title": "ダウンロード",
-                "description": "上のダウンロードボタンをクリックしてください。"
+        "features": {
+            "offline": {
+                "title": "オフライン",
+                "description": "ネット接続、アカウント、トラッキングなしで使えます。"
             },
-            "step2": {
-                "number": "ステップ2",
-                "title": "ファイルを開く",
-                "description": "ダウンロードが完了したら、.exeファイルを見つけて開いてください。"
+            "encrypted": {
+                "title": "暗号化された保管庫",
+                "description": "パスワードは暗号化してスマートフォンに保存されます。"
             },
-            "step3": {
-                "number": "ステップ3",
-                "title": "インストール",
-                "description": "インストーラーの指示に従ってください。完了です!"
+            "twoFactor": {
+                "title": "2FA 認証",
+                "description": "認証コードも同じアプリで管理できます。"
+            },
+            "generator": {
+                "title": "ジェネレーター",
+                "description": "強力なパスワードを数秒で作成できます。"
             }
         },
+        "how": {
+            "title": "ダウンロード方法",
+            "step1": "Google Play を開くか、QR コードを読み取ります",
+            "step2": "「インストール」をタップします",
+            "step3": "Sailock を開き、マスターパスワードを作成します",
+            "qr": "スマートフォンのカメラで読み取ってください",
+            "qrAlt": "Google Play で Sailock をダウンロードする QR コード"
+        },
+        "tutorials": {
+            "title": "チュートリアル",
+            "description": "Sailock の使い方をステップごとに学べます。",
+            "button": "チュートリアルを見る"
+        },
+        "windows": {
+            "title": "Windows をお使いですか？",
+            "button": "ダウンロード"
+        },
+        "action": {
+            "googlePlay": "Google Play で手に入れよう"
+        },
         "requirements": {
-            "title": "システム要件",
             "windows": {
                 "label": "Windows",
                 "description": "Windows 10以降、RAM 4GB、空きディスク容量200MB。"
             },
             "android": {
                 "label": "Android",
-                "description": "Android 8.0 以降。近日公開。"
-            },
-            "macLinux": {
-                "label": "macOS / Linux",
-                "description": "近日公開。"
+                "description": "Android 8.0 以降。"
             }
         }
     }

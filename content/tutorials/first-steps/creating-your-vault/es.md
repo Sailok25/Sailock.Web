@@ -2,31 +2,27 @@
 title: Crea tu primera bóveda
 description: Configura Sailock y elige una contraseña maestra que no vayas a perder.
 order: 2
-updated: 2026-11-15
+updated: 2026-12-17
 draft: true
 ---
 
-Tu bóveda es el archivo cifrado donde Sailock guarda tus contraseñas, notas y documentos. Vive **solo en tu dispositivo**: no hay cuenta ni nube.
+Tu bóveda es donde Sailock guarda, cifrados, tus contraseñas, notas y códigos. Vive **en tu dispositivo**: no hay cuenta ni nube.
 
-## Elige tu contraseña maestra
+## Crear la bóveda
 
-Al crear la bóveda, Sailock te pide una **contraseña maestra**. Es la única llave de todo lo que guardas.
+1. Abre Sailock. Verás la pantalla **Crea tu contraseña maestra**.
+2. Escribe tu contraseña maestra (mínimo 8 caracteres).
+3. Escríbela otra vez en **Repite la contraseña maestra**.
+4. Pulsa **Crear bóveda**.
 
-> **Importante:** la contraseña maestra no se puede recuperar ni restablecer. Sailock no la guarda ni tiene un servidor al que pedirla. Si la olvidas, pierdes tus datos para siempre.
+> **Importante:** la contraseña maestra no se puede recuperar. Si la olvidas, pierdes el acceso a tus datos.
 
-Una buena contraseña maestra:
+## Cómo elegirla
 
-- Es larga: una frase de varias palabras se recuerda mejor que símbolos al azar.
-- Es única: no la uses en ningún otro servicio.
-- Se apunta una sola vez, en papel, y se guarda en un lugar seguro.
-
-## Confirma y continúa
-
-1. Escribe la contraseña maestra.
-2. Repítela para confirmarla.
-3. Lee el aviso y marca la casilla para confirmar que entiendes que no hay recuperación.
-4. Crea la bóveda.
+- Que sea larga: una frase de varias palabras se recuerda mejor que símbolos al azar.
+- Que sea única: no la uses en ningún otro servicio.
+- Guárdala en un lugar seguro, por ejemplo apuntada en papel.
 
 ## Haz una copia de seguridad
 
-Cuando tengas algunos registros, exporta una copia de seguridad (archivo `.slock`) y guárdala en un lugar seguro. Mira *Exportar e importar una copia .slock*.
+Cuando tengas algunos registros, exporta una copia `.slock`. Mira *Exportar e importar una copia .slock*.

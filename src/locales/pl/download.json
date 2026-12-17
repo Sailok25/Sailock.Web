@@ -1,54 +1,58 @@
 {
     "download": {
         "title": "Pobierz Sailock",
-        "latestVersion": "Najnowsza wersja:",
-        "loadingVersion": "Wczytywanie najnowszej wersji...",
-        "os": {
-            "windows": "Windows",
-            "android": "Android",
-            "mac": "macOS",
-            "linux": "Linux",
-            "comingSoon": "Wkrótce"
+        "version": "Wersja",
+        "hero": {
+            "badge": "Dostępny na Androida",
+            "title": "Sailock w Twoim telefonie",
+            "description": "Menedżer haseł bez internetu, bez kont i bez chmury. Wszystko zaszyfrowane i zapisane w telefonie."
         },
-        "action": {
-            "downloadFor": "Pobierz dla",
-            "loading": "Wczytywanie...",
-            "viewReleases": "Zobacz wydania na GitHub",
-            "notAvailable": "Brak dostępnej wersji dla",
-            "androidSoon": "Sailock na Androida pojawi się już wkrótce."
-        },
-        "installSteps": {
-            "title": "Jak zainstalować",
-            "subtitle": "Trzy kroki i Twoje hasła będą chronione.",
-            "step1": {
-                "number": "Krok 1",
-                "title": "Pobierz",
-                "description": "Kliknij przycisk pobierania powyżej."
+        "features": {
+            "offline": {
+                "title": "Offline",
+                "description": "Działa bez internetu, kont i śledzenia."
             },
-            "step2": {
-                "number": "Krok 2",
-                "title": "Otwórz plik",
-                "description": "Po zakończeniu pobierania znajdź plik .exe i go otwórz."
+            "encrypted": {
+                "title": "Zaszyfrowany sejf",
+                "description": "Twoje hasła są przechowywane w telefonie w postaci zaszyfrowanej."
             },
-            "step3": {
-                "number": "Krok 3",
-                "title": "Zainstaluj",
-                "description": "Postępuj zgodnie z instrukcjami instalatora. Gotowe!"
+            "twoFactor": {
+                "title": "Uwierzytelnianie 2FA",
+                "description": "Trzymaj kody weryfikacyjne w tej samej aplikacji."
+            },
+            "generator": {
+                "title": "Generator",
+                "description": "Twórz silne hasła w kilka sekund."
             }
         },
+        "how": {
+            "title": "Jak pobrać",
+            "step1": "Otwórz Google Play lub zeskanuj kod QR",
+            "step2": "Kliknij Zainstaluj",
+            "step3": "Otwórz Sailock i utwórz hasło główne",
+            "qr": "Zeskanuj aparatem telefonu",
+            "qrAlt": "Kod QR do pobrania Sailock z Google Play"
+        },
+        "tutorials": {
+            "title": "Poradniki",
+            "description": "Naucz się w pełni korzystać z Sailock, krok po kroku.",
+            "button": "Zobacz poradniki"
+        },
+        "windows": {
+            "title": "Używasz Windowsa?",
+            "button": "Pobierz"
+        },
+        "action": {
+            "googlePlay": "Pobierz z Google Play"
+        },
         "requirements": {
-            "title": "Wymagania systemowe",
             "windows": {
                 "label": "Windows",
                 "description": "Windows 10 lub nowszy, 4 GB RAM, 200 MB wolnego miejsca na dysku."
             },
             "android": {
                 "label": "Android",
-                "description": "Android 8.0 lub nowszy. Wkrótce."
-            },
-            "macLinux": {
-                "label": "macOS / Linux",
-                "description": "Wkrótce."
+                "description": "Android 8.0 lub nowszy."
             }
         }
     }

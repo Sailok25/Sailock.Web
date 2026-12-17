@@ -1,39 +1,36 @@
 ---
 title: Export and import a .slock backup
-description: Move your vault between devices, or keep a safe copy, with an encrypted .slock file.
+description: Keep an encrypted copy of your vault or move it to another computer.
 order: 1
-updated: 2026-11-15
+updated: 2026-12-17
 draft: true
 ---
 
-A `.slock` file is an **encrypted copy of your vault**. You use it to keep a backup, to move to a new phone or computer, or to share data between Sailock for Windows and Sailock for Android.
+A `.slock` file is an **encrypted copy of your vault**. You can use it as a backup or to move your data to another computer.
 
-## How it is protected
+## Export
 
-When you export, you choose a **password for the file**. It can be different from your master password. Without it the file cannot be opened, so keep it safe.
+1. Open **Settings** and find **Import / Export data**.
+2. Click **Export** and enter your master password (and your 2FA code, if it's on).
+3. Choose a password for the file. It can be different from your master password.
+4. Save the `.slock` file.
 
-## Export a copy
+> **Important:** without the file's password, the backup cannot be opened.
 
-1. Open the settings and choose the export option.
-2. Choose a password for the file and repeat it.
-3. Choose where to save the `.slock` file.
+## Import
 
-> **Tip:** store a copy outside your device (an external drive or your own cloud storage). The file is encrypted, but it is only useful if you can reach it when you need it.
+1. Open **Settings** and, under **Import / Export data**, click **Import**.
+2. Click **Choose file** and select the `.slock` file.
+3. Type the password it was exported with.
+4. Choose what to do with the entries (see the table) and click **Continue**.
+5. Review the summary and confirm.
 
-## Import a copy
+## Add or replace
 
-1. Open the settings and choose the import option.
-2. Select the `.slock` file.
-3. Enter the password you chose when you exported it.
+| Option | What it does |
+| --- | --- |
+| Add everything (may duplicate) | Adds everything in the file, even if you already have it |
+| Add, skipping duplicates by name | Skips entries with the same name as one of yours |
+| Replace the entire vault | Deletes what you have and replaces it with the file. Asks you to type `REPLACE` |
 
-Entries that already exist in your vault are not duplicated. New ones are added.
-
-## Windows and Android
-
-Both apps use the same format. If you use an older version of Sailock for Windows (before 2.3.2), export from Android with the option for older Windows versions: the backup then keeps your entries but not folders, tags, categories or custom templates.
-
-## Moving to a new device
-
-1. On the old device, export a `.slock` backup.
-2. Copy the file to the new device (cable, cloud or any other way you trust).
-3. On the new device, install Sailock, create a vault and import the file.
+> **Careful:** before replacing, export a copy of what you have now.

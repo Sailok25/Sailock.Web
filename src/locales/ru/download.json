@@ -1,54 +1,58 @@
 {
     "download": {
         "title": "Скачать Sailock",
-        "latestVersion": "Последняя версия:",
-        "loadingVersion": "Загрузка последней версии...",
-        "os": {
-            "windows": "Windows",
-            "android": "Android",
-            "mac": "macOS",
-            "linux": "Linux",
-            "comingSoon": "Скоро"
+        "version": "Версия",
+        "hero": {
+            "badge": "Доступно на Android",
+            "title": "Sailock в вашем телефоне",
+            "description": "Менеджер паролей без интернета, без аккаунтов и без облака. Всё зашифровано и хранится в вашем телефоне."
         },
-        "action": {
-            "downloadFor": "Скачать для",
-            "loading": "Загрузка...",
-            "viewReleases": "Посмотреть релизы на GitHub",
-            "notAvailable": "Сборка пока недоступна для",
-            "androidSoon": "Sailock для Android скоро появится."
-        },
-        "installSteps": {
-            "title": "Как установить",
-            "subtitle": "Три шага — и ваши пароли будут защищены.",
-            "step1": {
-                "number": "Шаг 1",
-                "title": "Скачайте",
-                "description": "Нажмите на кнопку загрузки выше."
+        "features": {
+            "offline": {
+                "title": "Офлайн",
+                "description": "Работает без интернета, аккаунтов и слежки."
             },
-            "step2": {
-                "number": "Шаг 2",
-                "title": "Откройте файл",
-                "description": "После завершения загрузки найдите файл .exe и откройте его."
+            "encrypted": {
+                "title": "Зашифрованное хранилище",
+                "description": "Ваши пароли хранятся в телефоне в зашифрованном виде."
             },
-            "step3": {
-                "number": "Шаг 3",
-                "title": "Установите",
-                "description": "Следуйте инструкциям установщика. Готово!"
+            "twoFactor": {
+                "title": "2FA-аутентификатор",
+                "description": "Храните коды подтверждения в том же приложении."
+            },
+            "generator": {
+                "title": "Генератор",
+                "description": "Создавайте надёжные пароли за секунды."
             }
         },
+        "how": {
+            "title": "Как скачать",
+            "step1": "Откройте Google Play или отсканируйте QR-код",
+            "step2": "Нажмите «Установить»",
+            "step3": "Откройте Sailock и создайте мастер-пароль",
+            "qr": "Отсканируйте камерой телефона",
+            "qrAlt": "QR-код для скачивания Sailock из Google Play"
+        },
+        "tutorials": {
+            "title": "Инструкции",
+            "description": "Научитесь пользоваться Sailock шаг за шагом.",
+            "button": "Смотреть инструкции"
+        },
+        "windows": {
+            "title": "У вас Windows?",
+            "button": "Скачать"
+        },
+        "action": {
+            "googlePlay": "Скачать из Google Play"
+        },
         "requirements": {
-            "title": "Системные требования",
             "windows": {
                 "label": "Windows",
                 "description": "Windows 10 или новее, 4 ГБ ОЗУ, 200 МБ свободного места на диске."
             },
             "android": {
                 "label": "Android",
-                "description": "Android 8.0 или новее. Скоро."
-            },
-            "macLinux": {
-                "label": "macOS / Linux",
-                "description": "Скоро."
+                "description": "Android 8.0 или новее."
             }
         }
     }

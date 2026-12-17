@@ -1,54 +1,58 @@
 {
     "download": {
         "title": "下载 Sailock",
-        "latestVersion": "最新版本：",
-        "loadingVersion": "正在加载最新版本...",
-        "os": {
-            "windows": "Windows",
-            "android": "Android",
-            "mac": "macOS",
-            "linux": "Linux",
-            "comingSoon": "即将推出"
+        "version": "版本",
+        "hero": {
+            "badge": "Android 版现已推出",
+            "title": "手机上的 Sailock",
+            "description": "无需联网、无需账户、无需云端的密码管理器。所有数据加密并保存在你的手机中。"
         },
-        "action": {
-            "downloadFor": "下载适用于",
-            "loading": "加载中...",
-            "viewReleases": "在 GitHub 上查看发行版",
-            "notAvailable": "暂无可用的构建版本：",
-            "androidSoon": "Sailock 安卓版即将推出。"
-        },
-        "installSteps": {
-            "title": "如何安装",
-            "subtitle": "三个步骤即可保护您的密码。",
-            "step1": {
-                "number": "第 1 步",
-                "title": "下载",
-                "description": "点击上方的下载按钮。"
+        "features": {
+            "offline": {
+                "title": "离线可用",
+                "description": "无需网络、无需账户，不做任何跟踪。"
             },
-            "step2": {
-                "number": "第 2 步",
-                "title": "打开文件",
-                "description": "下载完成后，找到 .exe 文件并打开它。"
+            "encrypted": {
+                "title": "加密保险库",
+                "description": "你的密码加密保存在手机中。"
             },
-            "step3": {
-                "number": "第 3 步",
-                "title": "安装",
-                "description": "按照安装程序的说明操作。完成！"
+            "twoFactor": {
+                "title": "2FA 验证器",
+                "description": "在同一个应用中保存验证码。"
+            },
+            "generator": {
+                "title": "生成器",
+                "description": "几秒内生成高强度密码。"
             }
         },
+        "how": {
+            "title": "如何下载",
+            "step1": "打开 Google Play 或扫描二维码",
+            "step2": "点按“安装”",
+            "step3": "打开 Sailock 并创建主密码",
+            "qr": "用手机相机扫描",
+            "qrAlt": "在 Google Play 下载 Sailock 的二维码"
+        },
+        "tutorials": {
+            "title": "教程",
+            "description": "一步步学习如何用好 Sailock。",
+            "button": "查看教程"
+        },
+        "windows": {
+            "title": "使用 Windows？",
+            "button": "下载"
+        },
+        "action": {
+            "googlePlay": "在 Google Play 下载"
+        },
         "requirements": {
-            "title": "系统要求",
             "windows": {
                 "label": "Windows",
                 "description": "Windows 10 或更高版本，4 GB 内存，200 MB 可用磁盘空间。"
             },
             "android": {
                 "label": "Android",
-                "description": "Android 8.0 或更高版本。即将推出。"
-            },
-            "macLinux": {
-                "label": "macOS / Linux",
-                "description": "即将推出。"
+                "description": "Android 8.0 或更高版本。"
             }
         }
     }

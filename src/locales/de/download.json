@@ -1,54 +1,58 @@
 {
     "download": {
         "title": "Sailock herunterladen",
-        "latestVersion": "Neueste Version:",
-        "loadingVersion": "Neueste Version wird geladen...",
-        "os": {
-            "windows": "Windows",
-            "android": "Android",
-            "mac": "macOS",
-            "linux": "Linux",
-            "comingSoon": "Demnächst"
+        "version": "Version",
+        "hero": {
+            "badge": "Erhältlich für Android",
+            "title": "Sailock auf deinem Smartphone",
+            "description": "Dein Passwortmanager ohne Internet, ohne Konto und ohne Cloud. Alles verschlüsselt und auf deinem Smartphone gespeichert."
         },
-        "action": {
-            "downloadFor": "Herunterladen für",
-            "loading": "Wird geladen...",
-            "viewReleases": "Releases auf GitHub ansehen",
-            "notAvailable": "Noch kein Build verfügbar für",
-            "androidSoon": "Sailock für Android erscheint in Kürze."
-        },
-        "installSteps": {
-            "title": "So installierst du es",
-            "subtitle": "Drei Schritte, und deine Passwörter sind geschützt.",
-            "step1": {
-                "number": "Schritt 1",
-                "title": "Herunterladen",
-                "description": "Klicke auf die Download-Schaltfläche oben."
+        "features": {
+            "offline": {
+                "title": "Offline",
+                "description": "Funktioniert ohne Internet, Konto oder Tracking."
             },
-            "step2": {
-                "number": "Schritt 2",
-                "title": "Datei öffnen",
-                "description": "Sobald der Download abgeschlossen ist, suche die .exe-Datei und öffne sie."
+            "encrypted": {
+                "title": "Verschlüsselter Tresor",
+                "description": "Deine Passwörter werden verschlüsselt auf deinem Smartphone gespeichert."
             },
-            "step3": {
-                "number": "Schritt 3",
-                "title": "Installieren",
-                "description": "Folge den Anweisungen des Installationsprogramms. Fertig!"
+            "twoFactor": {
+                "title": "2FA-Authenticator",
+                "description": "Bewahre deine Bestätigungscodes in derselben App auf."
+            },
+            "generator": {
+                "title": "Generator",
+                "description": "Erstelle sichere Passwörter in Sekunden."
             }
         },
+        "how": {
+            "title": "So lädst du sie herunter",
+            "step1": "Öffne Google Play oder scanne den QR-Code",
+            "step2": "Tippe auf Installieren",
+            "step3": "Öffne Sailock und erstelle dein Master-Passwort",
+            "qr": "Mit der Handykamera scannen",
+            "qrAlt": "QR-Code zum Herunterladen von Sailock bei Google Play"
+        },
+        "tutorials": {
+            "title": "Anleitungen",
+            "description": "Lerne Schritt für Schritt, das Beste aus Sailock herauszuholen.",
+            "button": "Anleitungen ansehen"
+        },
+        "windows": {
+            "title": "Du nutzt Windows?",
+            "button": "Herunterladen"
+        },
+        "action": {
+            "googlePlay": "Jetzt bei Google Play"
+        },
         "requirements": {
-            "title": "Systemanforderungen",
             "windows": {
                 "label": "Windows",
                 "description": "Windows 10 oder höher, 4 GB RAM, 200 MB freier Speicherplatz."
             },
             "android": {
                 "label": "Android",
-                "description": "Android 8.0 oder neuer. Demnächst verfügbar."
-            },
-            "macLinux": {
-                "label": "macOS / Linux",
-                "description": "Demnächst."
+                "description": "Android 8.0 oder neuer."
             }
         }
     }

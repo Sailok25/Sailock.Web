@@ -1,54 +1,58 @@
 {
     "download": {
         "title": "Baixar Sailock",
-        "latestVersion": "Última versão:",
-        "loadingVersion": "Carregando a última versão...",
-        "os": {
-            "windows": "Windows",
-            "android": "Android",
-            "mac": "macOS",
-            "linux": "Linux",
-            "comingSoon": "Em breve"
+        "version": "Versão",
+        "hero": {
+            "badge": "Disponível no Android",
+            "title": "O Sailock no teu telemóvel",
+            "description": "O teu gestor de palavras-passe sem internet, sem contas e sem nuvem. Tudo cifrado e guardado no teu telemóvel."
         },
-        "action": {
-            "downloadFor": "Baixar para",
-            "loading": "Carregando...",
-            "viewReleases": "Ver releases no GitHub",
-            "notAvailable": "Ainda não há build disponível para",
-            "androidSoon": "O Sailock para Android chega muito em breve."
-        },
-        "installSteps": {
-            "title": "Como instalar",
-            "subtitle": "Três passos e você já estará protegendo suas senhas.",
-            "step1": {
-                "number": "Passo 1",
-                "title": "Baixar",
-                "description": "Clique no botão de download acima."
+        "features": {
+            "offline": {
+                "title": "Offline",
+                "description": "Funciona sem internet, contas ou rastreio."
             },
-            "step2": {
-                "number": "Passo 2",
-                "title": "Abra o arquivo",
-                "description": "Assim que o download terminar, localize o .exe e abra-o."
+            "encrypted": {
+                "title": "Cofre cifrado",
+                "description": "As tuas palavras-passe ficam cifradas no teu telemóvel."
             },
-            "step3": {
-                "number": "Passo 3",
-                "title": "Instale",
-                "description": "Siga as instruções do instalador. Pronto!"
+            "twoFactor": {
+                "title": "Autenticador 2FA",
+                "description": "Guarda os teus códigos de verificação na mesma app."
+            },
+            "generator": {
+                "title": "Gerador",
+                "description": "Cria palavras-passe seguras em segundos."
             }
         },
+        "how": {
+            "title": "Como descarregar",
+            "step1": "Abre o Google Play ou lê o código QR",
+            "step2": "Toca em Instalar",
+            "step3": "Abre o Sailock e cria a tua palavra-passe mestra",
+            "qr": "Lê com a câmara do telemóvel",
+            "qrAlt": "Código QR para descarregar o Sailock no Google Play"
+        },
+        "tutorials": {
+            "title": "Tutoriais",
+            "description": "Aprende a tirar partido do Sailock, passo a passo.",
+            "button": "Ver tutoriais"
+        },
+        "windows": {
+            "title": "Usas Windows?",
+            "button": "Descarregar"
+        },
+        "action": {
+            "googlePlay": "Disponível no Google Play"
+        },
         "requirements": {
-            "title": "Requisitos do sistema",
             "windows": {
                 "label": "Windows",
                 "description": "Windows 10 ou superior, 4 GB de RAM, 200 MB de espaço livre em disco."
             },
             "android": {
                 "label": "Android",
-                "description": "Android 8.0 ou superior. Em breve."
-            },
-            "macLinux": {
-                "label": "macOS / Linux",
-                "description": "Em breve."
+                "description": "Android 8.0 ou superior."
             }
         }
     }

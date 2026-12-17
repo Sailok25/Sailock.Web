@@ -4,163 +4,317 @@
     padding-bottom: var(--space-10);
 }
 
-/* OS selector tabs */
-.download-os-tabs {
-    display: flex;
-    justify-content: center;
-    gap: var(--space-3);
-    margin: var(--space-6) 0;
+.download-page h1,
+.download-page h2 {
+    color: var(--color-primary);
 }
 
-.download-os-tab {
-    display: flex;
+.dl-hero {
+    padding: var(--space-9) 0;
+    background: radial-gradient(ellipse at 75% 30%, var(--color-surface-alt), transparent 70%);
+}
+
+.dl-hero-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: var(--space-8);
+    max-width: 1050px;
+    margin-inline: auto;
+}
+
+.dl-hero-text h1 {
+    margin-top: var(--space-4);
+    line-height: 1.1;
+}
+
+.dl-hero-text > p {
+    max-width: 520px;
+    margin: var(--space-5) 0 var(--space-6);
+    color: var(--color-text-secondary);
+    font-size: 1.125rem;
+}
+
+.dl-badge {
+    display: inline-flex;
     align-items: center;
     gap: var(--space-2);
-    padding: var(--space-3) var(--space-5);
-
+    padding: var(--space-2) var(--space-4);
     border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-
+    border-radius: var(--radius-full);
     background: var(--color-surface);
-    color: var(--color-text-secondary);
-}
-
-.download-os-tab.is-active {
-    border-color: var(--color-primary);
     color: var(--color-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
 }
 
-.download-os-tab:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
+.dl-play {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-4) var(--space-6);
+    border-radius: var(--radius-full);
+    background: var(--color-primary);
+    color: #fff;
+    font-weight: var(--font-weight-semibold);
+    box-shadow: 0 10px 28px rgb(0 171 38 / 0.28);
+    transition: transform 0.2s ease, background 0.2s ease;
 }
 
-.download-os-soon {
-    font-size: var(--font-size-xs);
-    color: var(--color-text-muted);
+.dl-play:hover {
+    background: var(--color-primary-hover);
+    transform: translateY(-2px);
 }
 
-/* Botón de descarga principal */
-.download-action {
+.dl-meta {
     display: flex;
-    justify-content: center;
-    margin-top: var(--space-6);
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+    margin-top: var(--space-4);
+    padding: 0;
+    list-style: none;
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
 }
 
-/* Cómo instalarlo / Requisitos del sistema */
-.install-steps,
-.system-requirements {
-    max-width: 900px;
-    margin: var(--space-9) auto 0;
-
-    text-align: center;
+.dl-phone {
+    justify-self: center;
+    width: min(260px, 100%);
+    aspect-ratio: 9 / 18.5;
+    padding: 10px;
+    border-radius: 42px;
+    background: #1c2128;
+    border: 1px solid #3d444d;
+    box-shadow: 0 30px 70px rgb(0 0 0 / 0.28), 0 0 90px rgb(0 171 38 / 0.18);
+    transform: rotate(4deg);
 }
 
-.install-steps h2,
-.system-requirements h2 {
-    color: var(--color-primary);
-}
-
-.install-steps-subtitle {
-    margin-top: var(--space-2);
-    color: var(--color-text-secondary);
-}
-
-.install-steps-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: var(--space-4);
-    margin-top: var(--space-6);
-}
-
-.install-step-card {
+.dl-phone-screen {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+    gap: var(--space-5);
+    height: 100%;
+    border-radius: 33px;
+    background: linear-gradient(165deg, #0d1117 35%, #073b14);
+    color: #f0f6fc;
+}
 
+.dl-phone-screen img {
+    width: 96px;
+    height: 96px;
+}
+
+.dl-phone-screen strong {
+    font-size: 1.5rem;
+}
+
+.dl-phone-dots {
+    display: flex;
+    gap: 10px;
+}
+
+.dl-phone-dots i {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #16db65;
+}
+
+.dl-phone-lock {
+    display: flex;
     padding: var(--space-4);
+    border-radius: 50%;
+    background: #00ab26;
+}
 
+.dl-features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+    max-width: 1050px;
+    margin: var(--space-6) auto 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dl-features li {
+    padding: var(--space-5);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
-
     background: var(--color-surface);
 }
 
-.install-step-number {
-    display: inline-block;
-    padding: 2px var(--space-3);
-    margin-bottom: var(--space-3);
-
-    border-radius: var(--radius-full);
+.dl-features span,
+.dl-tutorials > span {
+    display: inline-flex;
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
     background: var(--color-surface-alt);
     color: var(--color-primary);
-
-    font-size: var(--font-size-xs);
-    font-weight: var(--font-weight-semibold);
-    letter-spacing: 0.03em;
 }
 
-.install-step-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    width: 48px;
-    height: 48px;
-    margin-bottom: var(--space-3);
-
-    border: 1.5px dashed var(--color-border);
-    border-radius: 50%;
-
-    color: var(--color-primary);
-}
-
-.install-step-card h3 {
+.dl-features h3 {
+    margin-top: var(--space-3);
     font-size: var(--font-size-base);
     font-weight: var(--font-weight-semibold);
-    margin-bottom: var(--space-2);
 }
 
-.install-step-card p {
+.dl-features p {
+    margin-top: var(--space-2);
     color: var(--color-text-secondary);
     font-size: var(--font-size-sm);
     line-height: 1.5;
 }
 
-/* Requisitos del sistema */
-.requirements-list {
-    margin-top: var(--space-6);
-    text-align: left;
+.dl-how {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: var(--space-8);
+    max-width: 1050px;
+    margin: var(--space-9) auto 0;
+    padding: var(--space-7);
+    border: 1px solid var(--color-border);
+    border-radius: 28px;
+    background: var(--color-surface);
 }
 
-.requirements-item {
+.dl-how ol {
+    display: grid;
+    gap: var(--space-4);
+    margin: var(--space-6) 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: paso;
+}
+
+.dl-how li {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: var(--space-3);
-    padding: var(--space-4);
+    counter-increment: paso;
+}
 
-    border-bottom: 1px solid var(--color-border);
+.dl-how li::before {
+    content: counter(paso);
+    display: grid;
+    place-items: center;
+    flex: 0 0 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--color-surface-alt);
     color: var(--color-primary);
+    font-weight: var(--font-weight-semibold);
 }
 
-.requirements-item strong {
-    color: var(--color-text);
+.dl-how figure {
+    width: 230px;
+    margin: 0;
+    text-align: center;
 }
 
-.requirements-item p {
+.dl-how figure img {
+    width: 100%;
+    padding: var(--space-3);
+    border-radius: 20px;
+    background: #fff;
+    border: 2px solid var(--color-primary);
+}
+
+.dl-how figcaption {
+    margin-top: var(--space-3);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.dl-tutorials,
+.dl-windows {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    max-width: 1050px;
+    margin: var(--space-6) auto 0;
+    padding: var(--space-5) var(--space-6);
+    border: 1px solid var(--color-border);
+    border-radius: 28px;
+}
+
+.dl-tutorials {
+    background: var(--color-surface);
+}
+
+.dl-tutorials > div,
+.dl-windows > div {
+    flex: 1;
+}
+
+.dl-tutorials h2 {
+    font-size: 1.375rem;
+}
+
+.dl-tutorials p,
+.dl-windows p {
     margin-top: var(--space-1);
     color: var(--color-text-secondary);
     font-size: var(--font-size-sm);
 }
 
-.requirements-item.is-disabled {
+.dl-windows {
+    border-style: dashed;
     color: var(--color-text-muted);
-    opacity: 0.7;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-    .install-steps-grid {
+.dl-windows strong {
+    color: var(--color-text);
+}
+
+@media (max-width: 900px) {
+    .dl-hero-grid,
+    .dl-how {
         grid-template-columns: 1fr;
+    }
+
+    .dl-hero-text {
+        text-align: center;
+    }
+
+    .dl-hero-text > p {
+        margin-inline: auto;
+    }
+
+    .dl-meta {
+        justify-content: center;
+    }
+
+    .dl-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dl-how {
+        padding: var(--space-5);
+    }
+
+    .dl-how figure {
+        justify-self: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .dl-features {
+        grid-template-columns: 1fr;
+    }
+
+    .dl-tutorials,
+    .dl-windows {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dl-play {
+        transition: none;
     }
 }

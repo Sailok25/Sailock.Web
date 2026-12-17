@@ -1,4 +1,5 @@
 import { IconBrandAndroid, IconBrandWindows } from "@tabler/icons-react";
+import { APP } from "@/config/app";
 import useLocale from "@/hooks/useLocale";
 
 export default function SystemRequirements() {
@@ -17,17 +18,15 @@ export default function SystemRequirements() {
                     </div>
                 </div>
 
-                <div className="requirements-item is-disabled">
+                <div className={`requirements-item ${APP.playStore ? "" : "is-disabled"}`}>
                     <IconBrandAndroid size={22} />
                     <div>
                         <strong>{t("download.requirements.android.label")}</strong>
-                        <p>{t("download.requirements.android.description")}</p>
+                        <p>
+                            {t("download.requirements.android.description")}
+                            {!APP.playStore && ` ${t("download.os.comingSoon")}.`}
+                        </p>
                     </div>
-                </div>
-
-                <div className="requirements-item is-disabled">
-                    <strong>{t("download.requirements.macLinux.label")}</strong>
-                    <p>{t("download.requirements.macLinux.description")}</p>
                 </div>
             </div>
         </section>

@@ -1,54 +1,58 @@
 {
     "download": {
         "title": "Sailock downloaden",
-        "latestVersion": "Laatste versie:",
-        "loadingVersion": "Laatste versie wordt geladen...",
-        "os": {
-            "windows": "Windows",
-            "android": "Android",
-            "mac": "macOS",
-            "linux": "Linux",
-            "comingSoon": "Binnenkort beschikbaar"
+        "version": "Versie",
+        "hero": {
+            "badge": "Beschikbaar op Android",
+            "title": "Sailock op je telefoon",
+            "description": "Je wachtwoordmanager zonder internet, zonder account en zonder cloud. Alles versleuteld en opgeslagen op je telefoon."
         },
-        "action": {
-            "downloadFor": "Downloaden voor",
-            "loading": "Laden...",
-            "viewReleases": "Releases bekijken op GitHub",
-            "notAvailable": "Nog geen build beschikbaar voor",
-            "androidSoon": "Sailock voor Android komt binnenkort."
-        },
-        "installSteps": {
-            "title": "Zo installeer je het",
-            "subtitle": "Drie stappen en je wachtwoorden zijn beveiligd.",
-            "step1": {
-                "number": "Stap 1",
-                "title": "Downloaden",
-                "description": "Klik op de downloadknop hierboven."
+        "features": {
+            "offline": {
+                "title": "Offline",
+                "description": "Werkt zonder internet, account of tracking."
             },
-            "step2": {
-                "number": "Stap 2",
-                "title": "Open het bestand",
-                "description": "Zodra de download is voltooid, zoek je het .exe-bestand en open je het."
+            "encrypted": {
+                "title": "Versleutelde kluis",
+                "description": "Je wachtwoorden worden versleuteld op je telefoon bewaard."
             },
-            "step3": {
-                "number": "Stap 3",
-                "title": "Installeren",
-                "description": "Volg de instructies van het installatieprogramma. Klaar!"
+            "twoFactor": {
+                "title": "2FA-authenticator",
+                "description": "Bewaar je verificatiecodes in dezelfde app."
+            },
+            "generator": {
+                "title": "Generator",
+                "description": "Maak sterke wachtwoorden in seconden."
             }
         },
+        "how": {
+            "title": "Zo download je de app",
+            "step1": "Open Google Play of scan de QR-code",
+            "step2": "Tik op Installeren",
+            "step3": "Open Sailock en maak je hoofdwachtwoord aan",
+            "qr": "Scan met de camera van je telefoon",
+            "qrAlt": "QR-code om Sailock te downloaden via Google Play"
+        },
+        "tutorials": {
+            "title": "Handleidingen",
+            "description": "Leer stap voor stap alles uit Sailock te halen.",
+            "button": "Bekijk handleidingen"
+        },
+        "windows": {
+            "title": "Gebruik je Windows?",
+            "button": "Downloaden"
+        },
+        "action": {
+            "googlePlay": "Download via Google Play"
+        },
         "requirements": {
-            "title": "Systeemvereisten",
             "windows": {
                 "label": "Windows",
                 "description": "Windows 10 of hoger, 4 GB RAM, 200 MB vrije schijfruimte."
             },
             "android": {
                 "label": "Android",
-                "description": "Android 8.0 of nieuwer. Binnenkort beschikbaar."
-            },
-            "macLinux": {
-                "label": "macOS / Linux",
-                "description": "Binnenkort beschikbaar."
+                "description": "Android 8.0 of nieuwer."
             }
         }
     }

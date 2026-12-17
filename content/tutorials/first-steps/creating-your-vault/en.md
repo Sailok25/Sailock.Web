@@ -1,32 +1,28 @@
 ---
 title: Create your first vault
-description: Set up Sailock and choose a master password you will never lose.
+description: Set up Sailock and choose a master password you won't lose.
 order: 2
-updated: 2026-11-15
+updated: 2026-12-17
 draft: true
 ---
 
-Your vault is the encrypted file where Sailock keeps your passwords, notes and documents. It lives **only on your device**: there is no account and no cloud.
+Your vault is where Sailock keeps your passwords, notes and codes, encrypted. It lives **on your device**: there is no account and no cloud.
 
-## Choose your master password
+## Create the vault
 
-When you create the vault, Sailock asks for a **master password**. It is the only key to everything you store.
+1. Open Sailock. You will see **Create your master password**.
+2. Type your master password (at least 8 characters).
+3. Type it again to confirm.
+4. Click **Create vault**.
 
-> **Important:** the master password cannot be recovered or reset. Sailock does not store it and has no server to ask for it. If you forget it, your data is lost for good.
+> **Important:** the master password cannot be recovered. If you forget it, you lose access to your data.
 
-A good master password:
+## Choosing it
 
-- Is long: a phrase of several words is easier to remember than random symbols.
-- Is unique: do not reuse a password from any other service.
-- Is written down once, on paper, and kept somewhere safe.
-
-## Confirm and continue
-
-1. Type the master password.
-2. Repeat it to confirm.
-3. Read the warning and tick the box to confirm you understand there is no recovery.
-4. Create the vault.
+- Make it long: a phrase of several words is easier to remember than random symbols.
+- Make it unique: don't use it for any other service.
+- Keep it somewhere safe, for example written on paper.
 
 ## Make a backup
 
-Once you have a few entries, export a backup (`.slock` file) and store it somewhere safe. See *Export and import a .slock backup*.
+Once you have a few entries, export a `.slock` copy. See *Export and import a .slock backup*.
